@@ -2,10 +2,13 @@
 
 A responsive **React 18 + Tailwind CSS** telemetry web dashboard for monitoring solar PV generation, battery state-of-charge (SoC), estimated daily energy savings, and DC load switching.
 
-
-## Screenshot
+## Screenshot & UI Walkthrough
 
 ![SolarFlow Telemetry Web Screenshot](./docs/screenshot.png)
+
+- **Header Controls**: Pause/resume the live telemetry stream (`Stream: Live`), toggle the simulated DC load (`DC Load: ON/OFF`), or export the rolling telemetry buffer to CSV.
+- **KPI Summary Cards**: Displays real-time PV power (`W`), panel voltage/current (`V` / `A`), LiFePO4 battery SoC (`%`), estimated daily yield (`kWh`), and daily electricity savings (`₱`).
+- **Live SVG Harvest Trend & Log Table**: Renders a responsive SVG area chart of recent wattage samples alongside a timestamped telemetry log table.
 
 ## Tech Stack
 
@@ -15,34 +18,6 @@ A responsive **React 18 + Tailwind CSS** telemetry web dashboard for monitoring 
 | Styling | Tailwind CSS 3 + PostCSS |
 | Data Visualization | Custom Responsive SVG Area Chart |
 | Build Tool | Vite 6 |
-
-## Features
-
-- **Real-Time Telemetry Stream** with pause/resume control
-- **DC Load Toggle** reflecting load draw impact on battery SoC
-- **Live SVG Area Chart** scaling dynamically to recent wattage samples
-- **Yield & Savings Estimator** computing daily kWh and PHP cost savings
-- **CSV Export** for spreadsheet or lab report analysis
-
-## Project Structure
-
-```text
-solarflow-telemetry-web/
-├── docs/
-│   └── ARCHITECTURE.md
-├── src/
-│   ├── components/
-│   │   └── PowerChart.jsx
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-├── package.json
-├── postcss.config.js
-├── tailwind.config.js
-├── vite.config.js
-└── README.md
-```
 
 ## Getting Started
 
