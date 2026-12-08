@@ -1,6 +1,11 @@
-# SolarFlow Telemetry Web
+﻿# SolarFlow Telemetry Web
 
 A responsive **React 18 + Tailwind CSS** telemetry web dashboard for monitoring solar PV generation, battery state-of-charge (SoC), estimated daily energy savings, and DC load switching.
+
+
+## Screenshot
+
+![SolarFlow Telemetry Web Screenshot](./docs/screenshot.png)
 
 ## Tech Stack
 
